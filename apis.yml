@@ -1,0 +1,32 @@
+aid: alphader-com
+name: Alphader
+description: 'Alphader is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/alphader-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-24'
+modified: '2026-12-24'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://alphader.com
+- type: Documentation
+  url: https://alphader.com/docs
+x-submission-notes: 'OWNER SUBMISSION. Alphader Market Data REST API & Hosted MCP server (crypto options,
+  perpetuals & derivatives analytics): - OpenAPI 3.1: https://rest.alphader.com/openapi.json - llms.txt:
+  https://rest.alphader.com/llms.txt - Hosted MCP (Streamable HTTP, X-API-KEY / Bearer): https://rest.alphader.com/mcp
+  - Official MCP Registry: com.alphader/alphader - CLI & Agent Skill: https://github.com/AlphaderHQ/alphader
+  (npm: alphader)'
+x-submission-probe: 2026-12-24 root 200, invented path 404; docs-given 200 html 59997; https://rest.alphader.com/openapi.json
+  200 openapi ops~4; https://rest.alphader.com/mcp 405  0; /llms.txt 200 text/plain 5694
