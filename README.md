@@ -64,5 +64,162 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Alphader is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://alphader.com
+Alphader is a crypto derivatives market data provider. The service covers options surfaces, implied volatility, Greeks, risk reversals and butterflies, perpetual open interest and volume, funding rates, liquidations, orderflow CVD, perpetual basis, long/short ratios and institutional futures COT positioning across major cryptocurrency exchanges. Access is offered through a REST API, a hosted Model Context Protocol server, a command line tool, chart dashboards and one-click CSV or JSON chart exports.
+
+**Areas:** Crypto · Derivatives · Options · Perpetuals · Futures · Market Data · Volatility · Analytics · REST API · MCP · Trading
+
+## Alphader on APIs.io
+
+Everything profiled for Alphader is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alphader-com/](https://apis.io/providers/alphader-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (10)
+
+- [Alphader Alphader Market Data REST API](https://apis.io/apis/alphader-com/alphader-com-alphader-market-data-rest-api-api/) — The Alphader Market Data REST API API from Alphader, for alphader market data rest api.
+- [Alphader Brief API](https://apis.io/apis/alphader-com/alphader-com-brief-api/) — The Brief API from Alphader, for brief.
+- [Alphader Catalog API](https://apis.io/apis/alphader-com/alphader-com-catalog-api/) — The Catalog API from Alphader, for catalog.
+- [Alphader Endpoints API](https://apis.io/apis/alphader-com/alphader-com-endpoints-api/) — The Endpoints API from Alphader, for endpoints.
+- [Alphader Health API](https://apis.io/apis/alphader-com/alphader-com-health-api/) — The Health API from Alphader, for health.
+- [Alphader Llms.txt API](https://apis.io/apis/alphader-com/alphader-com-llms-txt-api/) — The Llms.txt API from Alphader, for llms.txt.
+- [Alphader MCP API](https://apis.io/apis/alphader-com/alphader-com-mcp-api/) — The Mcp API from Alphader, for mcp.
+- [Alphader Openapi.json API](https://apis.io/apis/alphader-com/alphader-com-openapi-json-api/) — The Openapi.json API from Alphader, for openapi.json.
+- [Alphader Series API](https://apis.io/apis/alphader-com/alphader-com-series-api/) — The Series API from Alphader, for series.
+- [Alphader Views API](https://apis.io/apis/alphader-com/alphader-com-views-api/) — The Views API from Alphader, for views.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Alphader Agentic Access](https://apis.io/agentic-access/alphader-com/alphader-com-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [CatalogSummary](https://apis.io/schemas/alphader-com/alphader-com-catalog-summary/)
+- [EndpointsResponse](https://apis.io/schemas/alphader-com/alphader-com-endpoints-response/)
+- [OptionsBriefResponse](https://apis.io/schemas/alphader-com/alphader-com-options-brief-response/)
+- [SavedViewResponse](https://apis.io/schemas/alphader-com/alphader-com-saved-view-response/)
+- [SeriesJsonResponse](https://apis.io/schemas/alphader-com/alphader-com-series-json-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alphader Com Context](https://apis.io/jsonld/alphader-com/alphader-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Alphader Openapi Overlay](https://apis.io/overlays/alphader-com/alphader-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alphader API Rules](https://apis.io/rules/alphader-com/alphader-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Alphader Authentication](https://apis.io/security/alphader-com/alphader-com-authentication/)
+- [Alphader Domain Security](https://apis.io/security/alphader-com/alphader-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Alphader Plans Pricing](https://apis.io/plans/alphader-com/alphader-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Alphader Rate Limits](https://apis.io/rate-limits/alphader-com/alphader-com-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://alphader.com)
+- [Documentation](https://alphader.com/docs)
+- [Getting started](https://alphader.com/docs#quickstart)
+- [API reference](https://alphader.com/docs)
+- [Pricing](https://alphader.com/pricing)
+- [Support](https://alphader.com/contact)
+- [Terms of service](https://alphader.com/terms)
+- [Privacy policy](https://alphader.com/privacy)
+- [GitHub](https://github.com/AlphaderHQ)
+
+## API Evangelist rating
+
+**Kin Score 64.1** — strong · rubric 0.43.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 63.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 30.5 |
+| Developer ergonomics | 76.0 |
+| Access clarity | 59.1 |
+
+**Agent readiness 45.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 25.1** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alphader-com/](https://apis.io/providers/alphader-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Alphader: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/alphader-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
